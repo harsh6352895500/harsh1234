@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About | Harsh Tailor</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  body{
+    margin:0;
+    font-family:Segoe UI, Arial, sans-serif;
+    background:linear-gradient(135deg,#f8fafc,#eef2f7);
+    color:#111827;
+  }
+  nav{
+    background:#111827;
+    padding:14px;
+    text-align:center;
+  }
+  nav a{
+    color:#ffffff;
+    margin:0 14px;
+    text-decoration:none;
+    font-weight:600;
+  }
+  nav a:hover{ color:#fbbf24; }
+
+  header{
+    text-align:center;
+    padding:50px 20px 30px;
+  }
+  header h1{
+    font-size:40px;
+    margin:0;
+    letter-spacing:2px;
+  }
+  header p{
+    color:#6b7280;
+    margin-top:10px;
+  }
+
+  .container{
+    max-width:1000px;
+    margin:0 auto 60px;
+    padding:0 16px;
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    gap:30px;
+  }
+  @media(max-width:800px){ .container{ grid-template-columns:1fr; } }
+
+  .card{
+    background:#ffffff;
+    border-radius:18px;
+    padding:30px;
+    box-shadow:0 18px 40px rgba(0,0,0,0.1);
+  }
+  .card h2{
+    margin-top:0;
+    color:#1f2937;
+  }
+  .card p{
+    color:#4b5563;
+    line-height:1.7;
+    font-size:16px;
+  }
+  .highlight{
+    background:#fef3c7;
+    padding:14px;
+    border-left:5px solid #fbbf24;
+    border-radius:8px;
+    margin:20px 0;
+    font-weight:600;
+  }
+  .values{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:18px;
+    margin-top:20px;
+  }
+  .value{
+    background:#f9fafb;
+    border-radius:14px;
+    padding:20px;
+    text-align:center;
+  }
+  .value span{
+    font-size:30px;
+    display:block;
+    margin-bottom:8px;
+  }
+
+  footer{
+    background:#111827;
+    color:#ffffff;
+    text-align:center;
+    padding:12px;
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<header>
+  <h1>About Harsh Tailor</h1>
+  <p>Where perfect fitting meets trust & experience</p>
+</header>
+
+<section class="container">
+
+  <div class="card">
+    <h2>Our Story</h2>
+    <p>
+      Harsh Tailor ek bharosemand tailoring shop chhe jya
+      silai ne sirf kaam nathi, pan ek kala tarike joiye chhiye.
+      Varsho na anubhav sathe ame har customer ne
+      perfect fitting ane classy look aapva ma vishwas rakhiye chhiye.
+    </p>
+
+    <div class="highlight">
+      “Kapda sacha lage chhe tyare j vyakti confident lage chhe.”
+    </div>
+
+    <p>
+      Daily wear thi laine wedding & party wear sudhi,
+      Harsh Tailor ma har stitch ma quality, patience ane care jova male chhe.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Why Choose Us</h2>
+
+    <div class="values">
+      <div class="value">
+        <span>📐</span>
+        <b>Perfect Measurement</b>
+      </div>
+      <div class="value">
+        <span>🪡</span>
+        <b>Clean Stitching</b>
+      </div>
+      <div class="value">
+        <span>⏱️</span>
+        <b>On-Time Delivery</b>
+      </div>
+      <div class="value">
+        <span>🤝</span>
+        <b>Customer Trust</b>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Harsh Tailor | All Rights Reserved
+</footer>
+
+</body>
+</html>
